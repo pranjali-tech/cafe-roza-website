@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cafe Roza</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#fdfaf6;
+    color:#333;
+}
+
+header{
+    background:#4b2e2e;
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+header h1{
+    font-size:3rem;
+}
+
+header p{
+    margin-top:10px;
+    font-size:1.2rem;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 24px;
+    background:#d4a373;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+section{
+    padding:60px 10%;
+}
+
+.about{
+    text-align:center;
+}
+
+.menu{
+    background:#fff;
+}
+
+.menu-items{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#f7f3ef;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+}
+
+.gallery img{
+    width:100%;
+    border-radius:10px;
+}
+
+.contact{
+    text-align:center;
+    background:#4b2e2e;
+    color:white;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#2b1a1a;
+    color:white;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Cafe Roza ☕</h1>
+    <p>Fresh Coffee • Delicious Food • Cozy Atmosphere</p>
+    <a href="#menu" class="btn">View Menu</a>
+</header>
+
+<section class="about">
+    <h2>About Us</h2>
+    <br>
+    <p>
+        Welcome to Cafe Roza! We serve freshly brewed coffee,
+        handcrafted beverages, and delicious snacks in a warm,
+        comfortable environment.
+    </p>
+</section>
+
+<section class="menu" id="menu">
+    <h2 style="text-align:center;">Our Menu</h2>
+    <br><br>
+
+    <div class="menu-items">
+
+        <div class="card">
+            <h3>Espresso</h3>
+            <p>Rich & Strong Coffee</p>
+            <h4>₹120</h4>
+        </div>
+
+        <div class="card">
+            <h3>Cappuccino</h3>
+            <p>Creamy Milk Coffee</p>
+            <h4>₹180</h4>
+        </div>
+
+        <div class="card">
+            <h3>Cold Coffee</h3>
+            <p>Refreshing & Chilled</p>
+            <h4>₹200</h4>
+        </div>
+
+        <div class="card">
+            <h3>Chocolate Cake</h3>
+            <p>Freshly Baked</p>
+            <h4>₹150</h4>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2 style="text-align:center;">Gallery</h2>
+    <br><br>
+
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=800" alt="Coffee">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800" alt="Cafe">
+        <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=800" alt="Coffee Shop">
+    </div>
+</section>
+
+<section class="contact">
+    <h2>Visit Cafe Roza</h2>
+    <br>
+    <p>📍 chh. sambhajinagar, Maharashtra</p>
+    <p>📞 +91 98765 43210</p>
+    <p>✉ info@caferoza.com</p>
+</section>
+
+<footer>
+    <p>© 2026 Cafe Roza. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
